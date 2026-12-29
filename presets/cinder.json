@@ -1,0 +1,13 @@
+{
+  "format": "Retropia Studio 1",
+  "name": "Cinder Dynasty",
+  "theme": "hub-cinder",
+  "hub": "cinder",
+  "wheel": "CINEMATIC",
+  "view": "wall",
+  "accent": "#FFCC69",
+  "glow": "#FF645A",
+  "motion": 2,
+  "fanArt": false,
+  "spin": true
+}

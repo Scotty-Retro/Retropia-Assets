@@ -1,0 +1,13 @@
+{
+  "format": "Retropia Studio 1",
+  "name": "Pinball Palace",
+  "theme": "hub-pinball",
+  "hub": "pinball",
+  "wheel": "CINEMATIC",
+  "view": "alley",
+  "accent": "#FFDA77",
+  "glow": "#FF679E",
+  "motion": 2,
+  "fanArt": false,
+  "spin": true
+}

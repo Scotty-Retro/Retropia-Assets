@@ -1,0 +1,13 @@
+{
+  "format": "Retropia Studio 1",
+  "name": "Sunday Replay",
+  "theme": "hub-replay",
+  "hub": "replay",
+  "wheel": "CINEMATIC",
+  "view": "flow",
+  "accent": "#FFE2A5",
+  "glow": "#86DBFF",
+  "motion": 2,
+  "fanArt": false,
+  "spin": true
+}

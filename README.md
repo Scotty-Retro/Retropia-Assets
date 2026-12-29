@@ -2,6 +2,80 @@
 
 Community assets for Retropia Theme Studio
 
+## Volume 2
+
+Eight new collections add 264 transparent system wordmarks. Each one comes with a widescreen background, a colour pair and a matching music category.
+
+Open **Settings → Theme Studio → Assets → Online**. Pick a collection or mix the background, logos and palette. Choose **Download & preview** and then **Apply**. For offline use, download a theme ZIP and open it in **Settings → Theme Hub → More → Import theme ZIP**. The matching Studio preset is optional.
+
+### Electric Harbour
+
+[![Rainlit ferry terminal and a neon skyline](previews/harbour-sample.jpg)](themes/harbour.zip?raw=true)
+
+Prism Tide lettering · `#76F7FF` and `#FF65CE` · Music pairing **Neon Ferry**
+
+[Theme ZIP](themes/harbour.zip?raw=true) · [Background](backgrounds/harbour.jpg) · [33 logos](system-logos/harbour.zip?raw=true) · [Palette](palettes/harbour.json) · [Studio preset](presets/harbour.json) · [Logo preview](previews/harbour-logos.jpg)
+
+### Pinball Palace
+
+[![Chrome flippers and jewel-coloured cabinet lights](previews/pinball-sample.jpg)](themes/pinball.zip?raw=true)
+
+Marquee Gold lettering · `#FFDA77` and `#FF679E` · Music pairing **Brass Tokens**
+
+[Theme ZIP](themes/pinball.zip?raw=true) · [Background](backgrounds/pinball.jpg) · [33 logos](system-logos/pinball.zip?raw=true) · [Palette](palettes/pinball.json) · [Studio preset](presets/pinball.json) · [Logo preview](previews/pinball-logos.jpg)
+
+### Cloudport 16
+
+[![Floating island airships above a pixel sea](previews/cloudport-sample.jpg)](themes/cloudport.zip?raw=true)
+
+Sky Blocks lettering · `#B7FF72` and `#65E4FF` · Music pairing **Cloud Cartridge**
+
+[Theme ZIP](themes/cloudport.zip?raw=true) · [Background](backgrounds/cloudport.jpg) · [33 logos](system-logos/cloudport.zip?raw=true) · [Palette](palettes/cloudport.json) · [Studio preset](presets/cloudport.json) · [Logo preview](previews/cloudport-logos.jpg)
+
+### Cinder Dynasty
+
+[![Crimson dragon and lanterns above an imperial city](previews/cinder-sample.jpg)](themes/cinder.zip?raw=true)
+
+Crimson Fang lettering · `#FFCC69` and `#FF645A` · Music pairing **Lantern Oath**
+
+[Theme ZIP](themes/cinder.zip?raw=true) · [Background](backgrounds/cinder.jpg) · [33 logos](system-logos/cinder.zip?raw=true) · [Palette](palettes/cinder.json) · [Studio preset](presets/cinder.json) · [Logo preview](previews/cinder-logos.jpg)
+
+### Apex Thunder
+
+[![Rain-soaked mountain hairpin at racing speed](previews/apex-sample.jpg)](themes/apex.zip?raw=true)
+
+Pit Lane lettering · `#FFD852` and `#4FF7E1` · Music pairing **Carbon Skyline**
+
+[Theme ZIP](themes/apex.zip?raw=true) · [Background](backgrounds/apex.jpg) · [33 logos](system-logos/apex.zip?raw=true) · [Palette](palettes/apex.json) · [Studio preset](presets/apex.json) · [Logo preview](previews/apex-logos.jpg)
+
+### Perihelion
+
+[![A scout ship at the edge of a ringed world](previews/perihelion-sample.jpg)](themes/perihelion.zip?raw=true)
+
+Ion Halo lettering · `#9AF7FF` and `#B69CFF` · Music pairing **Tidal Orbit**
+
+[Theme ZIP](themes/perihelion.zip?raw=true) · [Background](backgrounds/perihelion.jpg) · [33 logos](system-logos/perihelion.zip?raw=true) · [Palette](palettes/perihelion.json) · [Studio preset](presets/perihelion.json) · [Logo preview](previews/perihelion-logos.jpg)
+
+### Laser Sentinel
+
+[![Armoured mech guarding a rain-soaked city](previews/sentinel-sample.jpg)](themes/sentinel.zip?raw=true)
+
+Strike Vector lettering · `#FF9D61` and `#62EEFF` · Music pairing **Laser District**
+
+[Theme ZIP](themes/sentinel.zip?raw=true) · [Background](backgrounds/sentinel.jpg) · [33 logos](system-logos/sentinel.zip?raw=true) · [Palette](palettes/sentinel.json) · [Studio preset](presets/sentinel.json) · [Logo preview](previews/sentinel-logos.jpg)
+
+### Sunday Replay
+
+[![A cosy game room after the rain](previews/replay-sample.jpg)](themes/replay.zip?raw=true)
+
+Soft Focus lettering · `#FFE2A5` and `#86DBFF` · Music pairing **Rain on the Glass**
+
+[Theme ZIP](themes/replay.zip?raw=true) · [Background](backgrounds/replay.jpg) · [33 logos](system-logos/replay.zip?raw=true) · [Palette](palettes/replay.json) · [Studio preset](presets/replay.json) · [Logo preview](previews/replay-logos.jpg)
+
+Volume 2 uses original AI-generated backgrounds and custom wordmarks for the 33 systems. No game files or fonts are included.
+
+## Volume 1
+
 **Volume 1** · Three themes, three palettes and 99 transparent system wordmarks covering 33 platforms. Click a preview to explore its files. Each preview shows the FBNeo logo.
 
 | [Neon Overdrive](#neon-overdrive) | [Dragon Kingdom](#dragon-kingdom) | [Arcade Legends](#arcade-legends) |
@@ -62,3 +136,4 @@ Pixel cabinets and candy-coloured chevrons. **Token Rush** lettering. Accent `#F
 Retropia Originals · Volume 1. The backgrounds are AI-generated illustrations created for Retropia. The wordmarks are original text treatments using Montserrat, Playfair Display and Oswald. No font files, ROMs, BIOS files or emulator binaries are included. System names identify compatible platforms. These designs are unofficial.
 
 For a contribution, include an original preview, creator credit and the terms under which others may use and redistribute the artwork. Please leave login details and personal files out of submissions.
+

@@ -1,0 +1,13 @@
+{
+  "format": "Retropia Studio 1",
+  "name": "Perihelion",
+  "theme": "hub-perihelion",
+  "hub": "perihelion",
+  "wheel": "CINEMATIC",
+  "view": "wall",
+  "accent": "#9AF7FF",
+  "glow": "#B69CFF",
+  "motion": 2,
+  "fanArt": false,
+  "spin": true
+}

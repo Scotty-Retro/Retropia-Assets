@@ -1,0 +1,13 @@
+{
+  "format": "Retropia Studio 1",
+  "name": "Cloudport 16",
+  "theme": "hub-cloudport",
+  "hub": "cloudport",
+  "wheel": "CINEMATIC",
+  "view": "wall",
+  "accent": "#B7FF72",
+  "glow": "#65E4FF",
+  "motion": 2,
+  "fanArt": false,
+  "spin": true
+}

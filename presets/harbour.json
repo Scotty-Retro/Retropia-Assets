@@ -1,0 +1,13 @@
+{
+  "format": "Retropia Studio 1",
+  "name": "Electric Harbour",
+  "theme": "hub-harbour",
+  "hub": "harbour",
+  "wheel": "CINEMATIC",
+  "view": "flow",
+  "accent": "#76F7FF",
+  "glow": "#FF65CE",
+  "motion": 2,
+  "fanArt": false,
+  "spin": true
+}

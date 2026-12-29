@@ -1,0 +1,13 @@
+{
+  "format": "Retropia Studio 1",
+  "name": "Apex Thunder",
+  "theme": "hub-apex",
+  "hub": "apex",
+  "wheel": "CINEMATIC",
+  "view": "flow",
+  "accent": "#FFD852",
+  "glow": "#4FF7E1",
+  "motion": 2,
+  "fanArt": false,
+  "spin": true
+}

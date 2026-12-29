@@ -1,0 +1,13 @@
+{
+  "format": "Retropia Studio 1",
+  "name": "Laser Sentinel",
+  "theme": "hub-sentinel",
+  "hub": "sentinel",
+  "wheel": "CINEMATIC",
+  "view": "alley",
+  "accent": "#FF9D61",
+  "glow": "#62EEFF",
+  "motion": 2,
+  "fanArt": false,
+  "spin": true
+}

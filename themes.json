@@ -72,6 +72,198 @@
       "preview": "acad59468789c197bfb0025b25b77c2948981c2fa9152a3c8fa91d03c8be1924",
       "bytes": 1198749,
       "sha256": "b980329496d68a8a02cf83d618668381bb8bba94daeada7cb37cc996cd401e4c"
+    },
+    {
+      "id": "harbour",
+      "title": "Electric Harbour",
+      "subtitle": "Rainlit ferry terminal and a neon skyline",
+      "credit": "Retropia Originals",
+      "revision": 1,
+      "accent": "#76F7FF",
+      "glow": "#FF65CE",
+      "music": "neon",
+      "layout": "flow",
+      "logoStyle": "Prism Tide",
+      "logos": {
+        "bytes": 1973172,
+        "sha256": "0b7f52d19668784e8459a60c10acbeb1e80bc5e18bafdf7f7d0a9620c9ef63ea"
+      },
+      "art": {
+        "bytes": 785053,
+        "sha256": "e91cc3bb06e103227d8aa4e9e2d9ec33fab5e8eb1bdcb7574e3fbf562235767c"
+      },
+      "sample": "15c14101963057fbaf0b8a01587eb6aa33c36bae153a125de95a5b11aa6a764e",
+      "preview": "59451e1c16a5b84fd7f395cad92a1588f67950f228afb3092363fe8007c26fd4",
+      "bytes": 2758721,
+      "sha256": "20740cc5309d9204f361ae7bd7b79e39309e0c7f1d778131d77080beb09b382f"
+    },
+    {
+      "id": "pinball",
+      "title": "Pinball Palace",
+      "subtitle": "Chrome flippers and jewel-coloured cabinet lights",
+      "credit": "Retropia Originals",
+      "revision": 1,
+      "accent": "#FFDA77",
+      "glow": "#FF679E",
+      "music": "arcade",
+      "layout": "alley",
+      "logoStyle": "Marquee Gold",
+      "logos": {
+        "bytes": 2023681,
+        "sha256": "f11903fb5fbf16420524f6342b400be637168ee9f6a71ed8d69f5636b9fd1a86"
+      },
+      "art": {
+        "bytes": 672403,
+        "sha256": "1efac120d7270b5865f53f0afdfdd3941a07488655e0aaf1ec87ce62bedce494"
+      },
+      "sample": "a185be13488d1fe23cd7d98d18862650bd2966011238ca4db99da2e911d4eb6c",
+      "preview": "7239519f2169486fcd544a0bea198c648029b446ea286c97d07b4cc5c11bb2bc",
+      "bytes": 2696547,
+      "sha256": "328effad045fd54531d907dc3e841953f2e01ba935a971b5e1ed606c1e782243"
+    },
+    {
+      "id": "cloudport",
+      "title": "Cloudport 16",
+      "subtitle": "Floating island airships above a pixel sea",
+      "credit": "Retropia Originals",
+      "revision": 1,
+      "accent": "#B7FF72",
+      "glow": "#65E4FF",
+      "music": "pixel",
+      "layout": "wall",
+      "logoStyle": "Sky Blocks",
+      "logos": {
+        "bytes": 708587,
+        "sha256": "44ff5a4fa5af3c97df54e0ee70e1066e31c105884b23d207b219520419b8b228"
+      },
+      "art": {
+        "bytes": 726081,
+        "sha256": "2a26d1e49dbe74833799eda7de803aba6d5ad22c18bab9ad04569f4ecdb8d86c"
+      },
+      "sample": "ccd3ba275678c9c4483b33601eec7132978a482d352f5103384a437ae2f32544",
+      "preview": "d66092ca38568aa3f5a0369d8c91226a5b38c776878ebe2834ab168cf51a40d8",
+      "bytes": 1435144,
+      "sha256": "cff999ff6b935c0e641f1903087b8b438e2433e7411ed28a40b001714f014749"
+    },
+    {
+      "id": "cinder",
+      "title": "Cinder Dynasty",
+      "subtitle": "Crimson dragon and lanterns above an imperial city",
+      "credit": "Retropia Originals",
+      "revision": 1,
+      "accent": "#FFCC69",
+      "glow": "#FF645A",
+      "music": "dragon",
+      "layout": "wall",
+      "logoStyle": "Crimson Fang",
+      "logos": {
+        "bytes": 2402283,
+        "sha256": "32bd2a589bb9bd1e0558084ad5d0dc0f56dbe4ccc98969e8c723914395b74015"
+      },
+      "art": {
+        "bytes": 898407,
+        "sha256": "78a844ad5456565046342069e58fa61a90fbd5bba29a2d0bef81b52b81a89b59"
+      },
+      "sample": "1105821e9b9dd272703536f25ba84e38d97bbd98ff6e26a806232b7198962c58",
+      "preview": "1e6cf9ff86386ab5d629a6e91804145a5b3fa705af44f8f3aab14f446bd3a1d4",
+      "bytes": 3301227,
+      "sha256": "f95176d59fd900bea01f55ef2104afe308d5da4db1efeff1bf5ea3a93e67a301"
+    },
+    {
+      "id": "apex",
+      "title": "Apex Thunder",
+      "subtitle": "Rain-soaked mountain hairpin at racing speed",
+      "credit": "Retropia Originals",
+      "revision": 1,
+      "accent": "#FFD852",
+      "glow": "#4FF7E1",
+      "music": "drive",
+      "layout": "flow",
+      "logoStyle": "Pit Lane",
+      "logos": {
+        "bytes": 1560157,
+        "sha256": "7a570d3c5128458cf44b2be0a3d6fa12fa2fc656a752e121a66556da007d268f"
+      },
+      "art": {
+        "bytes": 1071357,
+        "sha256": "9792399955e027ed3d4f660ddd431724cd2c89901506a2ae27a1a276ffed717a"
+      },
+      "sample": "b5a78d2703b17259fced1c0c9e9c6dacd8fa6897ff2814d050be81d28ac405de",
+      "preview": "a88db2a7b386bea9c0afd26786abe5835f101c566eba3d0e71ca127927177663",
+      "bytes": 2632114,
+      "sha256": "610d3d2d86cdb55dc34907939589f0eff1e974e745ec7eb38a7efc1673bc2708"
+    },
+    {
+      "id": "perihelion",
+      "title": "Perihelion",
+      "subtitle": "A scout ship at the edge of a ringed world",
+      "credit": "Retropia Originals",
+      "revision": 1,
+      "accent": "#9AF7FF",
+      "glow": "#B69CFF",
+      "music": "space",
+      "layout": "wall",
+      "logoStyle": "Ion Halo",
+      "logos": {
+        "bytes": 1832490,
+        "sha256": "57a19a24b628c19a5f952e8aa14a4f6d6833e84619fbe23446119c1612bf1025"
+      },
+      "art": {
+        "bytes": 613533,
+        "sha256": "3806be2cd208b5222e4b8fb531dd0a98f1a83df43a3960abab99b45676cfc19b"
+      },
+      "sample": "7adbef0c7207b04980c872c3c2d4d351109bd7b9477a24f810d6fb57537de06f",
+      "preview": "e8f97fe5cacd9c836d1d61f49cf1c323659765786d73826ca2b97e2990c31a2c",
+      "bytes": 2446473,
+      "sha256": "5653841b46ee15234aea07af241cec38799819b706e730946406d464f6bbe1d5"
+    },
+    {
+      "id": "sentinel",
+      "title": "Laser Sentinel",
+      "subtitle": "Armoured mech guarding a rain-soaked city",
+      "credit": "Retropia Originals",
+      "revision": 1,
+      "accent": "#FF9D61",
+      "glow": "#62EEFF",
+      "music": "action",
+      "layout": "alley",
+      "logoStyle": "Strike Vector",
+      "logos": {
+        "bytes": 1344581,
+        "sha256": "eb8fb955b594456f1d745efdcc00a137c0b984ad7f974f3a5043ecb7a6188530"
+      },
+      "art": {
+        "bytes": 739782,
+        "sha256": "8d8d9f1ab334531b0b9f8be84be1818a94ae89c3466b006496c0626ae251cea2"
+      },
+      "sample": "b3e114eb2ec5ee19926bd4c0a1e9997441e7b7540fae1620defccf693a0b91ee",
+      "preview": "009da5ec3150ee92e0cb76f41408d5b067d029ecebff580aa03394f79fe648fb",
+      "bytes": 2084857,
+      "sha256": "456fe8e7bd2bb731c7ee45a52583287cc044eacb1310864c31e06c75538ce97b"
+    },
+    {
+      "id": "replay",
+      "title": "Sunday Replay",
+      "subtitle": "A cosy game room after the rain",
+      "credit": "Retropia Originals",
+      "revision": 1,
+      "accent": "#FFE2A5",
+      "glow": "#86DBFF",
+      "music": "chill",
+      "layout": "flow",
+      "logoStyle": "Soft Focus",
+      "logos": {
+        "bytes": 1663650,
+        "sha256": "a2d69cb27369834b59297527178f55c64bb9ad314ce6f3bca871c07a3e53a524"
+      },
+      "art": {
+        "bytes": 724048,
+        "sha256": "24614b7a3d6fb0165efe5ea7cd27ffc500919535de07dca604aaa8b2667147ec"
+      },
+      "sample": "c75875ee40cc1807f555b6572f0adb8719039922c59a78f436c2be07e902503a",
+      "preview": "8a73e0fb0dc5bca79afc72890964ac877a87c4c38cbdfc665a650da2360013fa",
+      "bytes": 2388186,
+      "sha256": "84a59f20acf6ac53434e68a64ed4e3439fbdb7c360229a8370de7cc8b3455e97"
     }
   ]
 }
