@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "themes": [
+    {
+      "id": "overdrive",
+      "title": "Neon Overdrive",
+      "subtitle": "Synthwave skyline and chrome speed stripes",
+      "credit": "Retropia Originals",
+      "revision": 1,
+      "accent": "#58F6FF",
+      "glow": "#FF51BB",
+      "music": "drive",
+      "layout": "flow",
+      "logoStyle": "Chrome Sprint",
+      "logos": {
+        "bytes": 773476,
+        "sha256": "5839dac309e5475a4e9a55a567d6986c7ff41e31bae6be009518e39f0f66d138"
+      },
+      "art": {
+        "bytes": 528839,
+        "sha256": "1774e771ea6519b9a56c5be01c899e76da004743f9d3becd222954b5c04b1d28"
+      },
+      "sample": "a00b8172acea40070ccfee58340bae084c1280a02b67e357325a8174c7b2a41c",
+      "preview": "7b8f103e9b8e833b42dd04ceb7ac895454727eede59baf68ff2dbd482593cef2",
+      "bytes": 1302634,
+      "sha256": "e54287fe3ef4161210522c808fb5e082f8f5cf739a62aaf5b31fe6fea6bc2e7c"
+    },
+    {
+      "id": "dragon",
+      "title": "Dragon Kingdom",
+      "subtitle": "Jade scales, lantern light and gilded lettering",
+      "credit": "Retropia Originals",
+      "revision": 1,
+      "accent": "#FFD477",
+      "glow": "#4DF5CC",
+      "music": "dragon",
+      "layout": "wall",
+      "logoStyle": "Jade Crown",
+      "logos": {
+        "bytes": 875185,
+        "sha256": "1e3a9fd440bc783a66dd7f9e93753222912ef4346e2165e33f55f19360f639c3"
+      },
+      "art": {
+        "bytes": 528452,
+        "sha256": "35fe729a9724d79c75054cc37579cda96992f1d8edaa71f60a0e10ea4630d77b"
+      },
+      "sample": "a14deb863d8cea4cb1fc5efe5f6ab0a864b5b562002b9947bc767a5cc7bb93c9",
+      "preview": "91e397970293ebe72d4075e42a0fa48710353dd21a49490e1b3cf42ccd58bb22",
+      "bytes": 1404062,
+      "sha256": "69a9b81dfa366bc08268d177fcf0c19e57ad9d3776af84402322d17dc7bdd0d4"
+    },
+    {
+      "id": "afterhours",
+      "title": "Arcade Legends",
+      "subtitle": "Pixel cabinets and candy-coloured chevrons",
+      "credit": "Retropia Originals",
+      "revision": 1,
+      "accent": "#FFCA51",
+      "glow": "#56EFFF",
+      "music": "arcade",
+      "layout": "alley",
+      "logoStyle": "Token Rush",
+      "logos": {
+        "bytes": 565299,
+        "sha256": "314e910e6a61a65f4040e1bac306c50f85d2a38d88e4a0061ef4bfc548d17741"
+      },
+      "art": {
+        "bytes": 633473,
+        "sha256": "851810a3d31de8e220587d305e6e71a4c384f65258b703b7e2a7b804a8015b34"
+      },
+      "sample": "d608c9ff6d83ffbf18d26afa851f67fd4f928a91e4338ef8f561e07dc7a9c5e0",
+      "preview": "acad59468789c197bfb0025b25b77c2948981c2fa9152a3c8fa91d03c8be1924",
+      "bytes": 1198749,
+      "sha256": "b980329496d68a8a02cf83d618668381bb8bba94daeada7cb37cc996cd401e4c"
+    }
+  ]
+}

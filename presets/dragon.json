@@ -1,0 +1,13 @@
+{
+  "format": "Retropia Studio 1",
+  "name": "Dragon Kingdom",
+  "theme": "hub-dragon",
+  "hub": "dragon",
+  "wheel": "CINEMATIC",
+  "view": "wall",
+  "accent": "#FFD477",
+  "glow": "#4DF5CC",
+  "motion": 2,
+  "fanArt": false,
+  "spin": true
+}

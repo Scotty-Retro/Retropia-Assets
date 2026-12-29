@@ -1,0 +1,13 @@
+{
+  "format": "Retropia Studio 1",
+  "name": "Neon Overdrive",
+  "theme": "hub-overdrive",
+  "hub": "overdrive",
+  "wheel": "CINEMATIC",
+  "view": "flow",
+  "accent": "#58F6FF",
+  "glow": "#FF51BB",
+  "motion": 2,
+  "fanArt": false,
+  "spin": true
+}

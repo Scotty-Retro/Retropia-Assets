@@ -1,0 +1,13 @@
+{
+  "format": "Retropia Studio 1",
+  "name": "Arcade Legends",
+  "theme": "hub-afterhours",
+  "hub": "afterhours",
+  "wheel": "CINEMATIC",
+  "view": "alley",
+  "accent": "#FFCA51",
+  "glow": "#56EFFF",
+  "motion": 2,
+  "fanArt": false,
+  "spin": true
+}
