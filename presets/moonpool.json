@@ -1,0 +1,13 @@
+{
+  "format": "Retropia Studio 1",
+  "name": "Moonpool",
+  "theme": "hub-moonpool",
+  "hub": "moonpool",
+  "wheel": "CINEMATIC",
+  "view": "flow",
+  "accent": "#82FFF1",
+  "glow": "#FF829C",
+  "motion": 1,
+  "fanArt": false,
+  "spin": false
+}

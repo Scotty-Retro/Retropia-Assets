@@ -1,0 +1,13 @@
+{
+  "format": "Retropia Studio 1",
+  "name": "Snowline Rally",
+  "theme": "hub-snowline",
+  "hub": "snowline",
+  "wheel": "CARDS",
+  "view": "showcase",
+  "accent": "#91EBFF",
+  "glow": "#FF9049",
+  "motion": 3,
+  "fanArt": false,
+  "spin": true
+}

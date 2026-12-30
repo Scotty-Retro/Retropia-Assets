@@ -2,6 +2,36 @@
 
 Community assets for Retropia Theme Studio
 
+## Volume 3 · Moonpool, Snowline Rally and Starshift Disco
+
+Open **Settings → Theme Studio → Assets → Online**. Mix the three new backgrounds with 99 transparent system wordmarks. Download a collection before opening its optional Studio preset. For a matching intro, choose the [full theme](https://github.com/Scotty-Retro/Retropia-Themes) or use the [Startup Video Hub](https://github.com/Scotty-Retro/Retropia-Startup-Videos).
+
+### Moonpool
+
+[![Lantern light and koi beneath a silver moon](previews/moonpool-sample.jpg)](themes/moonpool.zip?raw=true)
+
+Lotus Pearl lettering · `#82FFF1` and `#FF829C` · Music pairing **Lotus Current**
+
+[Builder theme](themes/moonpool.zip?raw=true) · [Background](backgrounds/moonpool.jpg) · [33 logos](system-logos/moonpool.zip?raw=true) · [Palette](palettes/moonpool.json) · [Studio preset](presets/moonpool.json) · [Logo sheet](previews/moonpool-logos.jpg)
+
+### Snowline Rally
+
+[![An alpine rally stage at the last light of day](previews/snowline-sample.jpg)](themes/snowline.zip?raw=true)
+
+Ice Sprint lettering · `#91EBFF` and `#FF9049` · Music pairing **Summit Stage**
+
+[Builder theme](themes/snowline.zip?raw=true) · [Background](backgrounds/snowline.jpg) · [33 logos](system-logos/snowline.zip?raw=true) · [Palette](palettes/snowline.json) · [Studio preset](presets/snowline.json) · [Logo sheet](previews/snowline-logos.jpg)
+
+### Starshift Disco
+
+[![A chrome dance floor above a ringed planet](previews/starshift-sample.jpg)](themes/starshift.zip?raw=true)
+
+Cosmic Vinyl lettering · `#FFE285` and `#FF70D6` · Music pairing **Satellite Strut**
+
+[Builder theme](themes/starshift.zip?raw=true) · [Background](backgrounds/starshift.jpg) · [33 logos](system-logos/starshift.zip?raw=true) · [Palette](palettes/starshift.json) · [Studio preset](presets/starshift.json) · [Logo sheet](previews/starshift-logos.jpg)
+
+The illustrations were generated for Retropia. Wordmarks use Bodoni Moda, Barlow Condensed and Fraunces. The collection contains rendered lettering only. Platform names identify compatible systems.
+
 ## Volume 2
 
 Eight new collections add 264 transparent system wordmarks. Each one comes with a widescreen background, a colour pair and a matching music category.
@@ -136,4 +166,3 @@ Pixel cabinets and candy-coloured chevrons. **Token Rush** lettering. Accent `#F
 Retropia Originals · Volume 1. The backgrounds are AI-generated illustrations created for Retropia. The wordmarks are original text treatments using Montserrat, Playfair Display and Oswald. No font files, ROMs, BIOS files or emulator binaries are included. System names identify compatible platforms. These designs are unofficial.
 
 For a contribution, include an original preview, creator credit and the terms under which others may use and redistribute the artwork. Please leave login details and personal files out of submissions.
-

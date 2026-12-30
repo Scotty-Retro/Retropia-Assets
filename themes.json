@@ -264,6 +264,78 @@
       "preview": "8a73e0fb0dc5bca79afc72890964ac877a87c4c38cbdfc665a650da2360013fa",
       "bytes": 2388186,
       "sha256": "84a59f20acf6ac53434e68a64ed4e3439fbdb7c360229a8370de7cc8b3455e97"
+    },
+    {
+      "id": "moonpool",
+      "title": "Moonpool",
+      "subtitle": "Lantern light and koi beneath a silver moon",
+      "revision": 1,
+      "music": "chill",
+      "accent": "#82FFF1",
+      "bytes": 2039533,
+      "sha256": "cb8dedf614a6312fa2f99bd5aa87d9923ee2d51c4c9a4c62efd6516fcd83d92e",
+      "preview": "29c4957276a5028806d6fb7cf709889a33084f07b776e89e21fd99b799808921",
+      "credit": "Retropia Originals",
+      "layout": "flow",
+      "logoStyle": "Lotus Pearl",
+      "glow": "#FF829C",
+      "logos": {
+        "bytes": 1130093,
+        "sha256": "dc6dd10c69d662ef19e994acc3177e3b796aea73aae36402b43f4216b56f0d39"
+      },
+      "art": {
+        "bytes": 908897,
+        "sha256": "f3ac1c6efb3d989ee9bf9ca39f17e12590e5bc859cb450d0d82f0474590ba908"
+      },
+      "sample": "4900df6ee34c5b47ea8016a0ba3d37f0eb461545fe0dff4c7083d0b7a01c3744"
+    },
+    {
+      "id": "snowline",
+      "title": "Snowline Rally",
+      "subtitle": "An alpine rally stage at the last light of day",
+      "revision": 1,
+      "music": "drive",
+      "accent": "#91EBFF",
+      "bytes": 2004430,
+      "sha256": "e846f1c01c036851dea15c35275face621c648ef16e1b914bd82d50649eb2f31",
+      "preview": "7e2c7e2159aa216a42e95cf5e4dacc0e46567c8df4138b2221a144a984ed36c6",
+      "credit": "Retropia Originals",
+      "layout": "showcase",
+      "logoStyle": "Ice Sprint",
+      "glow": "#FF9049",
+      "logos": {
+        "bytes": 1124293,
+        "sha256": "b7bf91017ab60820decd3ff5d51ccf1cc6fb33225f19d1dabdadfeeac90bab2d"
+      },
+      "art": {
+        "bytes": 879621,
+        "sha256": "69b4b43e3199f983cdf6aee3f06b322da2efc3bb7d40178b59dde2ffe094265a"
+      },
+      "sample": "335a082d2baf33ec8a898db9db65aaad1cbb1b1fc2016eb57a753f8b3770bd06"
+    },
+    {
+      "id": "starshift",
+      "title": "Starshift Disco",
+      "subtitle": "A chrome dance floor above a ringed planet",
+      "revision": 1,
+      "music": "arcade",
+      "accent": "#FFE285",
+      "bytes": 1917552,
+      "sha256": "92441727180c3ecf72d6b91255cabb25965a4f95bbc5629823507ef531ed5430",
+      "preview": "02b697fe2257c90e8c3ef0fd35965b7bfa13e8a8b7c90faebb711807cf272943",
+      "credit": "Retropia Originals",
+      "layout": "cinema",
+      "logoStyle": "Cosmic Vinyl",
+      "glow": "#FF70D6",
+      "logos": {
+        "bytes": 1161454,
+        "sha256": "f76bfc69138a6915ced5769cbfcfc83101181afdea9ef20c0470670e6ae71805"
+      },
+      "art": {
+        "bytes": 755595,
+        "sha256": "d35c8eb6d6b2489a13763b94a20d78d4045ca70ff4add08b49a4907e4908b712"
+      },
+      "sample": "7fa2f4df7ac9e3e7e2af37e3369e795e6a5522443a1860764941d4e256c6ebc8"
     }
   ]
 }

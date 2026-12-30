@@ -1,0 +1,13 @@
+{
+  "format": "Retropia Studio 1",
+  "name": "Starshift Disco",
+  "theme": "hub-starshift",
+  "hub": "starshift",
+  "wheel": "CINEMATIC",
+  "view": "cinema",
+  "accent": "#FFE285",
+  "glow": "#FF70D6",
+  "motion": 2,
+  "fanArt": false,
+  "spin": true
+}
