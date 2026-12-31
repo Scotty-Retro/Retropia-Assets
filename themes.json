@@ -336,6 +336,102 @@
         "sha256": "d35c8eb6d6b2489a13763b94a20d78d4045ca70ff4add08b49a4907e4908b712"
       },
       "sample": "7fa2f4df7ac9e3e7e2af37e3369e795e6a5522443a1860764941d4e256c6ebc8"
+    },
+    {
+      "id": "chrome",
+      "title": "Chrome Circuit",
+      "subtitle": "Chrome console badges in a neon arcade tunnel",
+      "revision": 1,
+      "music": "arcade",
+      "accent": "#76F8FF",
+      "bytes": 2451125,
+      "sha256": "f2a5d9fab7f58a1ade73d8d10d1ff355514f532396902be8a2c9fe467ebb49ca",
+      "preview": "85f33ea50d82653d105365ee5b78d5ed8e7c8b8411b4285ecb3293c70007e50d",
+      "credit": "Retropia Originals",
+      "layout": "showcase",
+      "logoStyle": "Chrome Console Rings",
+      "glow": "#FF72D6",
+      "logos": {
+        "bytes": 1779046,
+        "sha256": "a0c01cee89103b9d410dd5488c221843219e60b38c0c14e7c5e35d531a40ca2b"
+      },
+      "art": {
+        "bytes": 671301,
+        "sha256": "f7e2f948fd0c9e7d70fd2fa07d21f8c37485bc59472b0fadc2ec5ba91854fe24"
+      },
+      "sample": "5434160ff437c4810e64e22d3ecc709b966f0daba0cf35d446265cdcafaf287f"
+    },
+    {
+      "id": "sundown",
+      "title": "Sundown Saloon",
+      "subtitle": "A lightgun cabinet at sunset in a frontier saloon",
+      "revision": 1,
+      "music": "action",
+      "accent": "#FFDE83",
+      "bytes": 1935405,
+      "sha256": "e0f2c7c4f78173930fefb3e047065a7adac228e9650ffa856eb6a3cb579ce743",
+      "preview": "30f1d2b85d2082ed885b6496919f7188d5011183667237fa70db1ad9c0af54de",
+      "credit": "Retropia Originals",
+      "layout": "video",
+      "logoStyle": "Sheriff Stars",
+      "glow": "#48F6E7",
+      "logos": {
+        "bytes": 1110605,
+        "sha256": "9ae415901dfcd292fea28d4a002995c972678b2eb9821de39fa200eedcb1ee39"
+      },
+      "art": {
+        "bytes": 823178,
+        "sha256": "197cc4f5c28d9f6837d436e9dcc341c48fe57dcad55a004bada9362c8bbde373"
+      },
+      "sample": "dbb104e37be7aa27befa91724e6fe5f1122eb31340e523e7e79e94a95d154536"
+    },
+    {
+      "id": "cinderkeep",
+      "title": "Cinder Keep",
+      "subtitle": "A dragon watches over lava falls and a cliffside keep",
+      "revision": 1,
+      "music": "dragon",
+      "accent": "#FFD477",
+      "bytes": 1754218,
+      "sha256": "99d8bab19b7fc2d11c982bddb814c4d993195822168f545f392df665a37401a8",
+      "preview": "6625564aab10b16b72eab4f114e21aa0ecf6ea0d2a988ab157d90dac9009d8b6",
+      "credit": "Retropia Originals",
+      "layout": "cinema",
+      "logoStyle": "Ember Crest",
+      "glow": "#FF814D",
+      "logos": {
+        "bytes": 1085032,
+        "sha256": "faf56aa77fd37e000e69418ce04849282c701a83a0a8977be6081aeba274bbe3"
+      },
+      "art": {
+        "bytes": 667495,
+        "sha256": "837fe8aadc96f6b9aaee55526ab9170a54ba38e63bac547712f79ce66c22fcbb"
+      },
+      "sample": "d07a9dacc86633a1f2645e235c034e2cfffa0b6818736aa2be057935c6921fea"
+    },
+    {
+      "id": "trench",
+      "title": "Midnight Trench",
+      "subtitle": "A luminous jellyfish and a submarine above a lost city",
+      "revision": 1,
+      "music": "chill",
+      "accent": "#72F9FF",
+      "bytes": 1791514,
+      "sha256": "4cd2c4b958e74b61f5eb22755ab718acd7be81666d1928a80fb6f891c999aaba",
+      "preview": "92de60fc8b97ed770308506759e2629390fa83f5c0680982f2d585440d30d937",
+      "credit": "Retropia Originals",
+      "layout": "flow",
+      "logoStyle": "Abyssal Tide",
+      "glow": "#D893FF",
+      "logos": {
+        "bytes": 1031580,
+        "sha256": "ad7ac523c032ea085e46a81604e33a7b32e85417b96a0aec91e2b317aacff3fc"
+      },
+      "art": {
+        "bytes": 758144,
+        "sha256": "3d58c4726c618fbd7987d83eb37f6f6c565161864339cdc44b453156eabd29d8"
+      },
+      "sample": "eca282c39fa5ff82e0972a4fc611cb1f18f009ff4a530cd15210cc4e426896a3"
     }
   ]
 }

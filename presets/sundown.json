@@ -1,0 +1,13 @@
+{
+  "format": "Retropia Studio 1",
+  "name": "Sundown Saloon",
+  "theme": "hub-sundown",
+  "hub": "sundown",
+  "wheel": "SPOTLIGHT",
+  "view": "video",
+  "accent": "#FFDE83",
+  "glow": "#48F6E7",
+  "motion": 1,
+  "fanArt": false,
+  "spin": false
+}

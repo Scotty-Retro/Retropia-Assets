@@ -1,0 +1,13 @@
+{
+  "format": "Retropia Studio 1",
+  "name": "Chrome Circuit",
+  "theme": "hub-chrome",
+  "hub": "chrome",
+  "wheel": "CARDS",
+  "view": "showcase",
+  "accent": "#76F8FF",
+  "glow": "#FF72D6",
+  "motion": 1,
+  "fanArt": false,
+  "spin": false
+}

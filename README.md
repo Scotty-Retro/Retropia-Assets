@@ -2,6 +2,36 @@
 
 Community assets for Retropia Theme Studio
 
+## Volume 4 · Chrome Console Rings
+
+In **Settings → Theme Studio → Assets → Online**, open **System logos** and select **Chrome Console Rings**. Choose a background and palette, then use **Download & preview**. The badges use the machine illustrations from Retropia with a chrome rim and a high-contrast nameplate. MAME and FinalBurn Neo each have a labelled arcade cabinet.
+
+Each collection below has 33 transparent PNGs. Install the matching builder theme before importing its optional Studio preset. The [full themes](https://github.com/Scotty-Retro/Retropia-Themes) include [startup videos](https://github.com/Scotty-Retro/Retropia-Startup-Videos).
+
+### Chrome Circuit · Chrome Console Rings
+
+[![Chrome console badges in a neon arcade tunnel](previews/chrome-sample.jpg)](previews/chrome-logos.jpg)
+
+[33 logos](system-logos/chrome.zip?raw=true) · [Logo sheet](previews/chrome-logos.jpg) · [Background](backgrounds/chrome.jpg) · [Palette](palettes/chrome.json) · [Builder theme](themes/chrome.zip?raw=true) · [Studio preset](presets/chrome.json)
+
+### Sundown Saloon · Sheriff Stars
+
+[![A lightgun cabinet at sunset in a frontier saloon](previews/sundown-sample.jpg)](previews/sundown-logos.jpg)
+
+[33 logos](system-logos/sundown.zip?raw=true) · [Logo sheet](previews/sundown-logos.jpg) · [Background](backgrounds/sundown.jpg) · [Palette](palettes/sundown.json) · [Builder theme](themes/sundown.zip?raw=true) · [Studio preset](presets/sundown.json)
+
+### Cinder Keep · Ember Crest
+
+[![A dragon watches over lava falls and a cliffside keep](previews/cinderkeep-sample.jpg)](previews/cinderkeep-logos.jpg)
+
+[33 logos](system-logos/cinderkeep.zip?raw=true) · [Logo sheet](previews/cinderkeep-logos.jpg) · [Background](backgrounds/cinderkeep.jpg) · [Palette](palettes/cinderkeep.json) · [Builder theme](themes/cinderkeep.zip?raw=true) · [Studio preset](presets/cinderkeep.json)
+
+### Midnight Trench · Abyssal Tide
+
+[![A luminous jellyfish and a submarine above a lost city](previews/trench-sample.jpg)](previews/trench-logos.jpg)
+
+[33 logos](system-logos/trench.zip?raw=true) · [Logo sheet](previews/trench-logos.jpg) · [Background](backgrounds/trench.jpg) · [Palette](palettes/trench.json) · [Builder theme](themes/trench.zip?raw=true) · [Studio preset](presets/trench.json)
+
 ## Volume 3 · Moonpool, Snowline Rally and Starshift Disco
 
 Open **Settings → Theme Studio → Assets → Online**. Mix the three new backgrounds with 99 transparent system wordmarks. Download a collection before opening its optional Studio preset. For a matching intro, choose the [full theme](https://github.com/Scotty-Retro/Retropia-Themes) or use the [Startup Video Hub](https://github.com/Scotty-Retro/Retropia-Startup-Videos).

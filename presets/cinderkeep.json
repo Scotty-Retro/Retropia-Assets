@@ -1,0 +1,13 @@
+{
+  "format": "Retropia Studio 1",
+  "name": "Cinder Keep",
+  "theme": "hub-cinderkeep",
+  "hub": "cinderkeep",
+  "wheel": "CINEMATIC",
+  "view": "cinema",
+  "accent": "#FFD477",
+  "glow": "#FF814D",
+  "motion": 1,
+  "fanArt": false,
+  "spin": false
+}

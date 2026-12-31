@@ -1,0 +1,13 @@
+{
+  "format": "Retropia Studio 1",
+  "name": "Midnight Trench",
+  "theme": "hub-trench",
+  "hub": "trench",
+  "wheel": "CINEMATIC",
+  "view": "flow",
+  "accent": "#72F9FF",
+  "glow": "#D893FF",
+  "motion": 1,
+  "fanArt": false,
+  "spin": false
+}
