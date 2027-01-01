@@ -1,0 +1,13 @@
+{
+  "format": "Retropia Studio 1",
+  "name": "Kitsune Bloom",
+  "theme": "hub-bloom",
+  "hub": "bloom",
+  "wheel": "CINEMATIC",
+  "view": "cinema",
+  "accent": "#FF88B2",
+  "glow": "#4FFFF2",
+  "motion": 1,
+  "fanArt": false,
+  "spin": false
+}

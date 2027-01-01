@@ -2,6 +2,30 @@
 
 Community assets for Retropia Theme Studio
 
+## Volume 5 · Neon Glass
+
+Open **Theme Studio → Assets → Online → System logos** to mix these illuminated wordmarks with any background. Each style includes 33 transparent PNGs. The regular builder themes are still images with logos and colours.
+
+For a moving background, download a **Studio motion ZIP** below, keep it zipped and open it with **Theme Studio → Presets → Import theme ZIP**. Each includes a quiet, eight-second loop and matching logos. Alternatively, add just the MP4 via **Motion FX → System video** with Motion enabled. Use [Theme Hub](https://github.com/Scotty-Retro/Retropia-Themes) for the editions with startup films.
+
+### Kitsune Bloom · Neon Blossom
+
+[![A white fox and cherry blossom beneath a crimson moon](previews/bloom-sample.jpg)](previews/bloom-logos.jpg)
+
+[Studio motion ZIP](studio/bloom.zip?raw=true) · [Motion loop](motion/bloom.mp4?raw=true) · [33 logos](system-logos/bloom.zip?raw=true) · [Logo sheet](previews/bloom-logos.jpg) · [Background](backgrounds/bloom.jpg) · [Palette](palettes/bloom.json) · [Builder theme](themes/bloom.zip?raw=true) · [Studio preset](presets/bloom.json)
+
+### Clockwork Tilt · Neon Deco
+
+[![An emerald-eyed brass owl inside a pinball machine](previews/coil-sample.jpg)](previews/coil-logos.jpg)
+
+[Studio motion ZIP](studio/coil.zip?raw=true) · [Motion loop](motion/coil.mp4?raw=true) · [33 logos](system-logos/coil.zip?raw=true) · [Logo sheet](previews/coil-logos.jpg) · [Background](backgrounds/coil.jpg) · [Palette](palettes/coil.json) · [Builder theme](themes/coil.zip?raw=true) · [Studio preset](presets/coil.json)
+
+### Solar Pursuit · Neon Slipstream
+
+[![A scarlet starfighter flies past a ringed planet](previews/solar-sample.jpg)](previews/solar-logos.jpg)
+
+[Studio motion ZIP](studio/solar.zip?raw=true) · [Motion loop](motion/solar.mp4?raw=true) · [33 logos](system-logos/solar.zip?raw=true) · [Logo sheet](previews/solar-logos.jpg) · [Background](backgrounds/solar.jpg) · [Palette](palettes/solar.json) · [Builder theme](themes/solar.zip?raw=true) · [Studio preset](presets/solar.json)
+
 ## Volume 4 · Chrome Console Rings
 
 In **Settings → Theme Studio → Assets → Online**, open **System logos** and select **Chrome Console Rings**. Choose a background and palette, then use **Download & preview**. The badges use the machine illustrations from Retropia with a chrome rim and a high-contrast nameplate. MAME and FinalBurn Neo each have a labelled arcade cabinet.

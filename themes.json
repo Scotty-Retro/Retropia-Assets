@@ -432,6 +432,93 @@
         "sha256": "3d58c4726c618fbd7987d83eb37f6f6c565161864339cdc44b453156eabd29d8"
       },
       "sample": "eca282c39fa5ff82e0972a4fc611cb1f18f009ff4a530cd15210cc4e426896a3"
+    },
+    {
+      "id": "bloom",
+      "title": "Kitsune Bloom",
+      "subtitle": "A white fox and cherry blossom beneath a crimson moon",
+      "revision": 1,
+      "music": "neon",
+      "accent": "#FF88B2",
+      "bytes": 2106675,
+      "sha256": "a45fd177c50cdba7a571f070252f5caffc0fb2f7e5219b1e8e30d9e1a1cc124f",
+      "preview": "75b779a6b584417d3e97ddcb0f8d06a6e2a60441feecfcdd33b790a864c731b2",
+      "credit": "Retropia Originals",
+      "layout": "cinema",
+      "logoStyle": "Neon Blossom",
+      "glow": "#4FFFF2",
+      "logos": {
+        "bytes": 1240841,
+        "sha256": "2e7da5944331c4598a6262ce860c8673b5fa532bc126d6018f4c512b4cc4b574"
+      },
+      "art": {
+        "bytes": 866114,
+        "sha256": "806f299d067387cf594dda20cd60691560b6f8d0cf3b0f34f949dcdf0896005b"
+      },
+      "sample": "7ca58240f71f41c132975b6365c8cfacf5fcf72da1c33679b2b6202ffcc66d4e",
+      "motionVideo": {
+        "path": "motion/bloom.mp4",
+        "bytes": 2532473,
+        "sha256": "b1bab6633d92d9eac155ce7167923b338fff5fa9292a333059a1704aa946d5df"
+      }
+    },
+    {
+      "id": "coil",
+      "title": "Clockwork Tilt",
+      "subtitle": "An emerald-eyed brass owl inside a pinball machine",
+      "revision": 1,
+      "music": "arcade",
+      "accent": "#FFCD66",
+      "bytes": 1987442,
+      "sha256": "5be4c13df489784c884c55bf7e97ee599a1b23594de519ea431821dcac8449a9",
+      "preview": "7e39bb86e2f9938c3f02691888e46d6124511a811bfc818dc802c8327306cdbd",
+      "credit": "Retropia Originals",
+      "layout": "showcase",
+      "logoStyle": "Neon Deco",
+      "glow": "#4BFFCD",
+      "logos": {
+        "bytes": 1017552,
+        "sha256": "cc71e2075f4c9c7260c1ded3af5c1b1b93df93644ac3bf1ac520d4cfd5eeed36"
+      },
+      "art": {
+        "bytes": 969684,
+        "sha256": "68032584a12181dff1b31526798009f95927c24561cc3912d893d80766cc7f57"
+      },
+      "sample": "50611e1a4040d005b6c421ff38cacef6a5867b91804a89a0c17967c181029f32",
+      "motionVideo": {
+        "path": "motion/coil.mp4",
+        "bytes": 3986680,
+        "sha256": "e886e4ec9760bf2511b05ee9dda064e659b210631d0db85ed3d35cd288f52690"
+      }
+    },
+    {
+      "id": "solar",
+      "title": "Solar Pursuit",
+      "subtitle": "A scarlet starfighter flies past a ringed planet",
+      "revision": 1,
+      "music": "space",
+      "accent": "#65ECFF",
+      "bytes": 2138713,
+      "sha256": "ac3cd000783668b0ed110b0775c28b79228ecbdefcab29f1179f308102e71690",
+      "preview": "ffde93ee86ec8f8e2b6f089b1bcf3dbc6286cac2d34d2c5a813a472a74c5bbcd",
+      "credit": "Retropia Originals",
+      "layout": "flow",
+      "logoStyle": "Neon Slipstream",
+      "glow": "#FF6FA7",
+      "logos": {
+        "bytes": 1098818,
+        "sha256": "7935922277078acf1b797967dc53a1012786af3731bc7e2b5364a4ced7c07120"
+      },
+      "art": {
+        "bytes": 1039791,
+        "sha256": "615b603998622ac281d68a21dac422fab952872f898aef670853a05bf5ac93ed"
+      },
+      "sample": "a7c1a900b2e3cf40b883e49f0cd4c3d9088f560996953a3acf4abba26aa6c4e7",
+      "motionVideo": {
+        "path": "motion/solar.mp4",
+        "bytes": 2200437,
+        "sha256": "d250461612bfac7b5cf80a5c2212a6509662d08c57612933bc4a7519084205e0"
+      }
     }
   ]
 }

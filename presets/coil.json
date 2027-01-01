@@ -1,0 +1,13 @@
+{
+  "format": "Retropia Studio 1",
+  "name": "Clockwork Tilt",
+  "theme": "hub-coil",
+  "hub": "coil",
+  "wheel": "CARDS",
+  "view": "showcase",
+  "accent": "#FFCD66",
+  "glow": "#4BFFCD",
+  "motion": 1,
+  "fanArt": false,
+  "spin": false
+}

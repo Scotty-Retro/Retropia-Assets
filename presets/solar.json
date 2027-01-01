@@ -1,0 +1,13 @@
+{
+  "format": "Retropia Studio 1",
+  "name": "Solar Pursuit",
+  "theme": "hub-solar",
+  "hub": "solar",
+  "wheel": "SPOTLIGHT",
+  "view": "flow",
+  "accent": "#65ECFF",
+  "glow": "#FF6FA7",
+  "motion": 1,
+  "fanArt": false,
+  "spin": false
+}
