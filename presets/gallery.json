@@ -1,0 +1,23 @@
+{
+  "format": "Retropia Studio 1",
+  "name": "The Console Gallery",
+  "theme": "hub-gallery",
+  "hub": "gallery",
+  "wheel": "CARDS",
+  "view": "museum",
+  "accent": "#FFE09A",
+  "glow": "#54ECFF",
+  "motion": 0,
+  "fanArt": false,
+  "spin": false,
+  "pro": {
+    "effect": 1,
+    "strength": 0,
+    "scale": 100,
+    "logoX": 0,
+    "logoY": 0,
+    "wheelX": 0,
+    "wheelY": 0,
+    "font": 0
+  }
+}

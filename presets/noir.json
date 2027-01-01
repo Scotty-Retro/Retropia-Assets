@@ -1,0 +1,23 @@
+{
+  "format": "Retropia Studio 1",
+  "name": "Midnight Ink",
+  "theme": "hub-noir",
+  "hub": "noir",
+  "wheel": "CINEMATIC",
+  "view": "cinema",
+  "accent": "#FF83AE",
+  "glow": "#73EDFC",
+  "motion": 1,
+  "fanArt": false,
+  "spin": false,
+  "pro": {
+    "effect": 2,
+    "strength": 0,
+    "scale": 100,
+    "logoX": 0,
+    "logoY": 0,
+    "wheelX": 0,
+    "wheelY": 0,
+    "font": 0
+  }
+}

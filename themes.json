@@ -519,6 +519,126 @@
         "bytes": 2200437,
         "sha256": "d250461612bfac7b5cf80a5c2212a6509662d08c57612933bc4a7519084205e0"
       }
+    },
+    {
+      "id": "volt",
+      "title": "Volt City",
+      "subtitle": "A jet-powered boxer takes on a towering tin robot",
+      "revision": 1,
+      "music": "action",
+      "accent": "#FFDF42",
+      "bytes": 2695773,
+      "sha256": "756ea8ca0275e48e35aa6d9c988a42c0ec76e2aca3e67e02f218b73870e3d7a3",
+      "preview": "f8d4734349cb16e9c7a2d917842ab471ca201d3a00fe7bcb9e742fa12798e43c",
+      "credit": "Retropia Originals",
+      "layout": "showcase",
+      "logoStyle": "Comic Burst",
+      "glow": "#5CEAFF",
+      "logos": {
+        "bytes": 1299032,
+        "sha256": "e2bed6ed3e7d85b57f432c96ebea4e976d09ca36ab20ecaf897cf2ce9138f9bd"
+      },
+      "art": {
+        "bytes": 1394868,
+        "sha256": "31e1576bd79b32ec70a34185f3d46b430f67fb8d2965cadf95c26ae074081e6f"
+      },
+      "sample": "356e75aec2bb269e32f76581709f1158255ef75e868a64234f70c52378d9ff87"
+    },
+    {
+      "id": "noir",
+      "title": "Midnight Ink",
+      "subtitle": "A raincoat, a fast car and a pink moon over the city",
+      "revision": 1,
+      "music": "chill",
+      "accent": "#FF83AE",
+      "bytes": 1920041,
+      "sha256": "d2428477e640c861f1dcd69492da8fe71668f2e9d7faed9c225e8085b0df877c",
+      "preview": "03946fd196c817ad8d142551b425873b99794648474d58bc2e86747ef9808793",
+      "credit": "Retropia Originals",
+      "layout": "cinema",
+      "logoStyle": "Noir Marquee",
+      "glow": "#73EDFC",
+      "logos": {
+        "bytes": 984864,
+        "sha256": "b2c6276be5ad69515c7a6aaab89526c21f9a179c184d86ebdadcb8c25efaa508"
+      },
+      "art": {
+        "bytes": 933120,
+        "sha256": "9eec1e04c8698598567c02fa2906f581c15b27316e19a307c3da5c56cb220d35"
+      },
+      "sample": "e2ba72eaf75863c106ee8e64cd96e342682a9d7aca5ecde19a064cc8e6f55468"
+    },
+    {
+      "id": "kaiju",
+      "title": "Monster Frequency",
+      "subtitle": "A giant reptile faces a red mech across the skyline",
+      "revision": 1,
+      "music": "arcade",
+      "accent": "#C7FF44",
+      "bytes": 2300341,
+      "sha256": "8e606f54ae8b317df8ea65e71b8e198503180a4cdcdc9a3f4aa1d9f7c80bfe41",
+      "preview": "ee2389b9a1c667a9abd33f8fd5280ae650e52f2e7b3e862fc59abfd3b8aa7de4",
+      "credit": "Retropia Originals",
+      "layout": "flow",
+      "logoStyle": "Kaiju Slash",
+      "glow": "#46F7BE",
+      "logos": {
+        "bytes": 1221545,
+        "sha256": "0c148b81cf0ffaa0cd38d53f306490962fa04e7dca1e76b1fdc8d3821186acb5"
+      },
+      "art": {
+        "bytes": 1076909,
+        "sha256": "618659b12e8be99ac4f9a6a487df6bbb49ef8d7825e91fe98ecee22c72aef3cb"
+      },
+      "sample": "091184ce9fec191b6709291075a1ccc970eb40eabf123d3f6c99acb70f9c6ca6"
+    },
+    {
+      "id": "dust",
+      "title": "Dust Devils",
+      "subtitle": "A clockwork drifter meets the last train at dusk",
+      "revision": 1,
+      "music": "drive",
+      "accent": "#FFCC6C",
+      "bytes": 1841660,
+      "sha256": "c6375cac0a43b2a28f170e5e7f495ff3bd287b7a9cd5179993bf824f055590b3",
+      "preview": "e9c09ef893d4c685222f9d8f37dbf074652f83265aafe91c0cbfcd257ae00613",
+      "credit": "Retropia Originals",
+      "layout": "video",
+      "logoStyle": "Frontier Press",
+      "glow": "#65EFD6",
+      "logos": {
+        "bytes": 857140,
+        "sha256": "ea16ae9b31369c1d42628cd2d8c6cfd62302f48092331e5635faaf39137257ba"
+      },
+      "art": {
+        "bytes": 982459,
+        "sha256": "ad1b4385bd60775966eeeda01c953ee9e724a427bbdf17a2ce23d3fbd6b1ddb0"
+      },
+      "sample": "190e0124a384abf83afbd0a7f5ae0c2916627cfd2260a67a932c21997bde5e42"
+    },
+    {
+      "id": "gallery",
+      "title": "The Console Gallery",
+      "subtitle": "Blue-lit exhibits with brass nameplates for every system",
+      "revision": 1,
+      "music": "chill",
+      "accent": "#FFE09A",
+      "bytes": 2720267,
+      "sha256": "f831efb44dbb3dffa8d2aacd020d72a6cf71981af16e37866631e55659e10a59",
+      "preview": "14cd6ad80fa9a5e5b29fd69bc9dca9cd22024a3574dde91048b6ca8bc0e782d7",
+      "credit": "Retropia Originals",
+      "layout": "museum",
+      "logoStyle": "Glass Display Cases",
+      "glow": "#54ECFF",
+      "logos": {
+        "bytes": 2137867,
+        "sha256": "d44e64daab65896bd2f48a1c1ae693c4bc6b287b6fa1fabe67a191bf75a4b213"
+      },
+      "art": {
+        "bytes": 581860,
+        "sha256": "67b0df1f9347e70f3fe67748c4ed33e110c37ade8380d146b65a894beb4d818c"
+      },
+      "sample": "58373d47a4a438c531a9499de73b3055eac2dec948148071a63bbe134b18218c"
     }
   ]
 }

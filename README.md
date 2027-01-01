@@ -2,6 +2,42 @@
 
 Community assets for Retropia Theme Studio
 
+## Volume 6 · Comic Collection and The Console Gallery
+
+Choose **Theme Studio → Assets → Online → System logos** to mix these styles with other backgrounds. Each sheet has 33 transparent PNGs. Select an image to see the complete set. For the illuminated hardware collection, look for **Glass Display Cases**.
+
+For the optional Studio presets, install the matching background and logos together from Assets, then use **Theme Studio → Presets → Import preset** with the matching JSON. For the complete themes in one step, use [Theme Hub](https://github.com/Scotty-Retro/Retropia-Themes).
+
+### Volt City · Comic Burst
+
+[![A jet-powered boxer takes on a towering tin robot](previews/volt-sample.jpg)](previews/volt-logos.jpg)
+
+[System logos ZIP](system-logos/volt.zip?raw=true) · [Background](backgrounds/volt.jpg) · [Studio theme](themes/volt.zip?raw=true) · [Palette](palettes/volt.json) · [Studio preset](presets/volt.json?raw=true) · [Retropia wordmark](wordmarks/volt.png)
+
+### Midnight Ink · Noir Marquee
+
+[![A raincoat, a fast car and a pink moon over the city](previews/noir-sample.jpg)](previews/noir-logos.jpg)
+
+[System logos ZIP](system-logos/noir.zip?raw=true) · [Background](backgrounds/noir.jpg) · [Studio theme](themes/noir.zip?raw=true) · [Palette](palettes/noir.json) · [Studio preset](presets/noir.json?raw=true) · [Retropia wordmark](wordmarks/noir.png)
+
+### Monster Frequency · Kaiju Slash
+
+[![A giant reptile faces a red mech across the skyline](previews/kaiju-sample.jpg)](previews/kaiju-logos.jpg)
+
+[System logos ZIP](system-logos/kaiju.zip?raw=true) · [Background](backgrounds/kaiju.jpg) · [Studio theme](themes/kaiju.zip?raw=true) · [Palette](palettes/kaiju.json) · [Studio preset](presets/kaiju.json?raw=true) · [Retropia wordmark](wordmarks/kaiju.png)
+
+### Dust Devils · Frontier Press
+
+[![A clockwork drifter meets the last train at dusk](previews/dust-sample.jpg)](previews/dust-logos.jpg)
+
+[System logos ZIP](system-logos/dust.zip?raw=true) · [Background](backgrounds/dust.jpg) · [Studio theme](themes/dust.zip?raw=true) · [Palette](palettes/dust.json) · [Studio preset](presets/dust.json?raw=true) · [Retropia wordmark](wordmarks/dust.png)
+
+### The Console Gallery · Glass Display Cases
+
+[![Blue-lit exhibits with brass nameplates for every system](previews/gallery-sample.jpg)](previews/gallery-logos.jpg)
+
+[System logos ZIP](system-logos/gallery.zip?raw=true) · [Background](backgrounds/gallery.jpg) · [Studio theme](themes/gallery.zip?raw=true) · [Palette](palettes/gallery.json) · [Studio preset](presets/gallery.json?raw=true)
+
 ## Volume 5 · Neon Glass
 
 Open **Theme Studio → Assets → Online → System logos** to mix these illuminated wordmarks with any background. Each style includes 33 transparent PNGs. The regular builder themes are still images with logos and colours.

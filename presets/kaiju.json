@@ -1,0 +1,23 @@
+{
+  "format": "Retropia Studio 1",
+  "name": "Monster Frequency",
+  "theme": "hub-kaiju",
+  "hub": "kaiju",
+  "wheel": "SPOTLIGHT",
+  "view": "flow",
+  "accent": "#C7FF44",
+  "glow": "#46F7BE",
+  "motion": 1,
+  "fanArt": false,
+  "spin": false,
+  "pro": {
+    "effect": 4,
+    "strength": 0,
+    "scale": 100,
+    "logoX": 0,
+    "logoY": 0,
+    "wheelX": 0,
+    "wheelY": 0,
+    "font": 0
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "format": "Retropia Studio 1",
+  "name": "Volt City",
+  "theme": "hub-volt",
+  "hub": "volt",
+  "wheel": "CARDS",
+  "view": "showcase",
+  "accent": "#FFDF42",
+  "glow": "#5CEAFF",
+  "motion": 1,
+  "fanArt": false,
+  "spin": false,
+  "pro": {
+    "effect": 5,
+    "strength": 0,
+    "scale": 100,
+    "logoX": 0,
+    "logoY": 0,
+    "wheelX": 0,
+    "wheelY": 0,
+    "font": 0
+  }
+}
